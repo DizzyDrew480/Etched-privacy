@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Etched</title>
+  <style>
+    :root {
+      --bg: #f6f1e7;
+      --surface: #ffffff;
+      --ink: #0b2a4a;
+      --muted: #4b5c6b;
+      --accent: #0a8f83;
+      --border: #e2d8c5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c1720;
+        --surface: #12222f;
+        --ink: #f4ead7;
+        --muted: #a9bdd1;
+        --accent: #2fd6c3;
+        --border: #23384a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.9rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .summary {
+      background: color-mix(in srgb, var(--accent) 10%, transparent);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    p, li { font-size: 0.98rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Etched</h1>
+    <p class="subtitle">Last updated: 14 December 2026 &middot; Package ID: <code>com.etched.surf</code></p>
+
+    <div class="summary">
+      <strong>In short:</strong> Etched is an offline-first surf scratch map and session log.
+      Your surf spots, session logs, notes, and photos stay on your device. We do not run user
+      accounts, collect personal data, show ads, or use analytics/tracking SDKs.
+    </div>
+
+    <h2>1. Information Stored on Your Device</h2>
+    <p>
+      Everything you create or record in Etched — including custom surf spots, session logs
+      ("marks"), ratings, board details, notes, wishlist and bucket list selections, tracker goals,
+      profile name, avatar selection, and photos you choose to add — is stored locally in private
+      app storage on your device.
+    </p>
+    <ul>
+      <li>Etched does not transmit your surf journal, custom spots, or photos to any server operated by us.</li>
+      <li>Android cloud Auto Backup is disabled in the app; moving data between devices uses the manual JSON export/import feature that you control.</li>
+    </ul>
+
+    <h2>2. Device Permissions</h2>
+    <ul>
+      <li>
+        <strong>Approximate Location (<code>ACCESS_COARSE_LOCATION</code>, optional):</strong>
+        Requested only if you choose to sort your Wishlist ("Want to surf") by distance. Your
+        approximate location is used strictly on-device to calculate distances to surf spots and
+        is never saved, logged, or sent to any server.
+      </li>
+      <li>
+        <strong>Network Access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong>
+        Used only to download map tiles and run optional place searches when you search for a
+        location on the map.
+      </li>
+      <li>
+        <strong>Photos &amp; Camera:</strong>
+        Etched uses Android's built-in Photo Picker and system Camera app so you only share the
+        specific photos you choose to attach to a surf spot or profile avatar.
+      </li>
+    </ul>
+
+    <h2>3. Third-Party Services</h2>
+    <p>
+      Etched includes no advertising networks, analytics SDKs, or crash-reporting trackers. When
+      you use the online map features, your device connects directly to the following third-party
+      services:
+    </p>
+    <ul>
+      <li>
+        <strong>OpenFreeMap (<code>tiles.openfreemap.org</code>):</strong> Provides vector map
+        tiles, styles, icons, and fonts for the interactive map. Standard network request metadata
+        (such as your IP address) is received by OpenFreeMap to serve tiles.
+      </li>
+      <li>
+        <strong>OpenStreetMap Nominatim (<code>nominatim.openstreetmap.org</code>):</strong>
+        Queried only when you explicitly run a place search on the map, sending the search text
+        you typed to find matching coordinates.
+      </li>
+    </ul>
+    <p>
+      Built-in surf spot catalogues, country flags, badges, and Pastel country outlines
+      (Natural Earth public-domain data) are bundled directly inside the app.
+    </p>
+
+    <h2>4. Backups and Imports</h2>
+    <p>
+      Manual JSON backups and optional Swellscope CSV or Strava bulk export ZIP imports are read
+      from and written to files you explicitly choose through Android's system file picker. All
+      processing happens locally on your device. Etched is an independent app and is not affiliated
+      with or endorsed by Swellscope or Strava.
+    </p>
+
+    <h2>5. Data Deletion</h2>
+    <p>
+      Because all user data is stored exclusively on your device, you can delete individual spots,
+      sessions, or photos inside the app at any time, or remove all app data permanently by
+      clearing the app's storage in Android Settings or uninstalling Etched.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Etched does not knowingly collect personal information from anyone, including children
+      under the age of 13.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      If Etched adds new features that change how data or permissions are used, this policy will
+      be updated and the "Last updated" date at the top of the page will be revised.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>
+      If you have questions about this privacy policy or Etched, please contact the developer at:
+      <strong>alegg7395@gmail.com</strong>
+    </p>
+
+    <footer>
+      Etched &mdash; Surf Scratch Map &amp; Session Log
+    </footer>
+  </main>
+</body>
+</html>
